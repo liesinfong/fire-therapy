@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgniCare | Terapi Api Tradisional Profesional</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        charcoal: '#1A1A1A',
+                        burntorange: '#CC5500',
+                        cream: '#F9F7F2',
+                        gold: '#B8860B'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(26, 26, 26, 0.7), rgba(26, 26, 26, 0.7)), 
+                        url('https://images.unsplash.com/photo-1540555700478-4be289fbecee?q=80&w=1600&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-cream text-charcoal font-sans selection:bg-burntorange selection:text-white">
+
+    <!-- NAVBAR -->
+    <nav class="fixed w-full z-50 glass-nav border-b border-gray-100 transition-all duration-300" id="main-nav">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2 group cursor-pointer">
+                <i class="fa-solid fa-fire-flame-curved text-burntorange text-2xl group-hover:scale-110 transition-transform"></i>
+                <span class="font-heading font-bold text-xl tracking-tight uppercase">Agni<span class="text-burntorange">Care</span></span>
+            </div>
+            
+            <!-- Desktop Links -->
+            <div class="hidden md:flex space-x-10 items-center font-medium text-xs uppercase tracking-widest">
+                <a href="#beranda" class="hover:text-burntorange transition-colors">Beranda</a>
+                <a href="#manfaat" class="hover:text-burntorange transition-colors">Manfaat</a>
+                <a href="#cara-kerja" class="hover:text-burntorange transition-colors">Cara Kerja</a>
+                <a href="#booking" class="bg-burntorange text-white px-7 py-3 rounded-full hover:bg-orange-800 transition-all shadow-lg hover:shadow-orange-200">Pesan Sekarang</a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="md:hidden text-2xl" onclick="toggleMobileMenu()">
+                <i class="fa-solid fa-bars-staggered" id="menu-icon"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t p-6 space-y-6 shadow-2xl">
+            <a href="#beranda" onclick="toggleMobileMenu()" class="block font-semibold text-lg">Beranda</a>
+            <a href="#manfaat" onclick="toggleMobileMenu()" class="block font-semibold text-lg">Manfaat</a>
+            <a href="#cara-kerja" onclick="toggleMobileMenu()" class="block font-semibold text-lg">Cara Kerja</a>
+            <a href="#booking" onclick="toggleMobileMenu()" class="block text-burntorange font-bold text-lg underline">Pesan Sekarang</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header id="beranda" class="hero-bg min-h-screen flex items-center justify-center text-center text-white px-6">
+        <div class="max-w-4xl pt-20">
+            <span class="inline-block px-4 py-1 border border-burntorange rounded-full text-burntorange font-bold text-xs uppercase tracking-[0.3em] mb-6 animate-pulse">
+                Traditional Healing
+            </span>
+            <h1 class="font-heading text-5xl md:text-7xl font-bold leading-[1.1] mb-8">
+                Pulihkan Energi <br><span class="text-burntorange italic">Lewat Kehangatan</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 mb-12 max-w-2xl mx-auto font-light leading-relaxed">
+                Teknik pengobatan api (Huo Liao) untuk membantu detoksifikasi, melancarkan aliran darah, dan meredakan ketegangan otot kronis.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-5 justify-center">
+                <a href="#booking" class="bg-burntorange text-white px-10 py-5 rounded-xl font-bold hover:bg-orange-800 transition-all transform hover:-translate-y-1 shadow-xl">
+                    Jadwalkan Sesi
+                </a>
+                <a href="#manfaat" class="bg-white/5 backdrop-blur-md border border-white/20 px-10 py-5 rounded-xl font-bold hover:bg-white/10 transition-all">
+                    Lihat Manfaat
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- TENTANG (Garis Besar dengan gambar si91.jpg) -->
+    <section class="py-24 md:py-32 bg-white">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
+            <div class="relative group">
+                <div class="absolute -top-4 -left-4 w-full h-full border-2 border-burntorange rounded-2xl group-hover:top-0 group-hover:left-0 transition-all"></div>
+                <!-- Menggunakan gambar yang diunggah pengguna -->
+                <img src="si91.jpg" class="rounded-2xl shadow-2xl relative z-10 transition-transform duration-500 group-hover:scale-[1.02] w-full object-cover aspect-[4/3]" alt="Suasana Terapi AgniCare">
+            </div>
+            <div>
+                <h2 class="font-heading text-4xl font-bold mb-8 leading-tight">Teknik Kuno untuk <br>Kebutuhan Modern</h2>
+                <div class="space-y-6 text-gray-600 leading-relaxed text-lg">
+                    <p>
+                        Terapi Api adalah warisan pengobatan yang memanfaatkan energi panas untuk menyeimbangkan <span class="text-charcoal font-semibold italic">Qi</span> (energi vital) dalam tubuh. 
+                    </p>
+                    <p>
+                        Dengan menggunakan ramuan herbal cair dan lapisan handuk pelindung, panas dialirkan secara presisi ke titik-titik meridian untuk mengusir "hawa dingin" dan kelembapan penyebab penyakit.
+                    </p>
+                </div>
+                <div class="mt-10 grid grid-cols-2 gap-8 border-t border-gray-100 pt-10">
+                    <div>
+                        <p class="text-4xl font-bold text-burntorange">5000+</p>
+                        <p class="text-xs uppercase tracking-widest font-bold mt-2">Pasien Puas</p>
+                    </div>
+                    <div>
+                        <p class="text-4xl font-bold text-burntorange">100%</p>
+                        <p class="text-xs uppercase tracking-widest font-bold mt-2">Bahan Alami</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MANFAAT -->
+    <section id="manfaat" class="py-24 md:py-32 bg-cream/50">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                <div class="max-w-xl">
+                    <h2 class="font-heading text-4xl font-bold mb-4 uppercase">Kebaikan untuk Raga</h2>
+                    <p class="text-gray-500">Membantu proses pemulihan alami tubuh tanpa bahan kimia berbahaya.</p>
+                </div>
+                <div class="h-px flex-grow bg-gray-200 mx-10 hidden md:block"></div>
+                <i class="fa-solid fa-fire text-burntorange/20 text-6xl"></i>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Manfaat Cards -->
+                <div class="bg-white p-10 rounded-[2rem] hover:bg-charcoal hover:text-white transition-all duration-500 group shadow-sm">
+                    <div class="w-14 h-14 bg-burntorange/10 rounded-xl flex items-center justify-center mb-8 group-hover:bg-burntorange transition-colors">
+                        <i class="fa-solid fa-spa text-2xl text-burntorange group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl mb-4 italic">Relaksasi Total</h3>
+                    <p class="text-gray-400 group-hover:text-gray-300 text-sm leading-relaxed">Menghilangkan ketegangan saraf dan memberikan ketenangan batin yang mendalam.</p>
+                </div>
+                <div class="bg-white p-10 rounded-[2rem] hover:bg-charcoal hover:text-white transition-all duration-500 group shadow-sm">
+                    <div class="w-14 h-14 bg-burntorange/10 rounded-xl flex items-center justify-center mb-8 group-hover:bg-burntorange transition-colors">
+                        <i class="fa-solid fa-droplet text-2xl text-burntorange group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl mb-4 italic">Detoksifikasi</h3>
+                    <p class="text-gray-400 group-hover:text-gray-300 text-sm leading-relaxed">Membantu sirkulasi limfatik untuk mengeluarkan racun melalui pori-pori.</p>
+                </div>
+                <div class="bg-white p-10 rounded-[2rem] hover:bg-charcoal hover:text-white transition-all duration-500 group shadow-sm">
+                    <div class="w-14 h-14 bg-burntorange/10 rounded-xl flex items-center justify-center mb-8 group-hover:bg-burntorange transition-colors">
+                        <i class="fa-solid fa-bolt text-2xl text-burntorange group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl mb-4 italic">Sirkulasi Darah</h3>
+                    <p class="text-gray-400 group-hover:text-gray-300 text-sm leading-relaxed">Memperlebar pembuluh darah kapiler untuk aliran nutrisi yang lebih lancar.</p>
+                </div>
+                <div class="bg-white p-10 rounded-[2rem] hover:bg-charcoal hover:text-white transition-all duration-500 group shadow-sm">
+                    <div class="w-14 h-14 bg-burntorange/10 rounded-xl flex items-center justify-center mb-8 group-hover:bg-burntorange transition-colors">
+                        <i class="fa-solid fa-shield-heart text-2xl text-burntorange group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl mb-4 italic">Imunitas</h3>
+                    <p class="text-gray-400 group-hover:text-gray-300 text-sm leading-relaxed">Meningkatkan metabolisme seluler untuk memperkuat daya tahan tubuh.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROSEDUR -->
+    <section id="cara-kerja" class="py-24 bg-charcoal text-white overflow-hidden">
+        <div class="container mx-auto px-6 flex flex-col lg:flex-row gap-20 items-center">
+            <div class="lg:w-1/2">
+                <h2 class="font-heading text-4xl font-bold mb-10 leading-tight">Standar <span class="text-burntorange">Keamanan</span> Medis</h2>
+                <div class="space-y-8">
+                    <div class="flex gap-6">
+                        <span class="flex-shrink-0 w-12 h-12 rounded-full border border-burntorange flex items-center justify-center text-burntorange font-bold">01</span>
+                        <div>
+                            <h4 class="font-bold text-xl mb-2 italic text-burntorange">Layering Protection</h4>
+                            <p class="text-gray-400 leading-relaxed">Kami menggunakan 10 hingga 15 lapis handuk basah khusus untuk memastikan panas hanya terserap tanpa melukai kulit.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <span class="flex-shrink-0 w-12 h-12 rounded-full border border-burntorange flex items-center justify-center text-burntorange font-bold">02</span>
+                        <div>
+                            <h4 class="font-bold text-xl mb-2 italic text-burntorange">Controlled Heat</h4>
+                            <p class="text-gray-400 leading-relaxed">Api hanya diaktifkan selama 3-5 detik tiap putaran, diawasi langsung oleh terapis profesional bersertifikat.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:w-1/2">
+                <div class="aspect-video bg-zinc-900 rounded-[2rem] overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1519823551276-649759353a39?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover opacity-60" alt="Proses Terapi">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section id="booking" class="py-24 bg-cream">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden flex flex-col lg:flex-row max-w-6xl mx-auto">
+                <div class="lg:w-1/3 bg-charcoal p-12 text-white">
+                    <h2 class="font-heading text-3xl font-bold mb-6">Mulai Sesi Anda</h2>
+                    <p class="text-gray-400 mb-10">Rasakan perubahan nyata pada tubuh Anda hari ini.</p>
+                    <div class="space-y-6 text-sm">
+                        <div class="flex items-center space-x-4">
+                            <i class="fa-solid fa-phone text-burntorange"></i>
+                            <span>+62 812 3456 7890</span>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <i class="fa-solid fa-location-dot text-burntorange"></i>
+                            <span>Jakarta Selatan, Indonesia</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-2/3 p-12">
+                    <form onsubmit="event.preventDefault(); alert('Booking berhasil dikirim!')" class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <input type="text" placeholder="Nama Lengkap" class="w-full border-b border-gray-200 py-3 outline-none focus:border-burntorange transition-colors" required>
+                            <input type="tel" placeholder="Nomor WhatsApp" class="w-full border-b border-gray-200 py-3 outline-none focus:border-burntorange transition-colors" required>
+                        </div>
+                        <select class="w-full border-b border-gray-200 py-3 outline-none focus:border-burntorange transition-colors">
+                            <option>Signature Fire Detox</option>
+                            <option>Stress Relief Ritual</option>
+                        </select>
+                        <button class="w-full bg-burntorange text-white py-5 rounded-xl font-bold uppercase tracking-widest hover:bg-orange-700 transition-colors shadow-lg">Konfirmasi Jadwal</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-charcoal text-white py-12 border-t border-white/5">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-sm text-gray-500 uppercase tracking-[0.2em]">&copy; 2026 AgniCare Traditional Healing</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>
